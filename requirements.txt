@@ -1,0 +1,9 @@
+librosa
+numpy
+pyaudio
+pygame
+soundfile
+torch
+transformers
+gradio
+
